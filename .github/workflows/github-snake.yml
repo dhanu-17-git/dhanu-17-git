@@ -1,0 +1,33 @@
+name: Generate Grand Line Snake 🐍
+
+on:
+  schedule:
+    - cron: "0 0 * * *"       # runs every day at 00:00 UTC
+  workflow_dispatch:          # run manually from the Actions tab
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate contribution snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: dhanu-17-git
+          outputs: |
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake-crimson.svg?color_snake=#e11d48&color_dots=#161b22,#4c0519,#9f1239,#e11d48,#f59e0b
+
+      - name: Push snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
