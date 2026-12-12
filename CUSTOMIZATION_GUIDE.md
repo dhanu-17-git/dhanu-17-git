@@ -1,6 +1,6 @@
 # 🏴‍☠️ The Will of D. · Grand Line Edition GitHub Profile — Customization & Deployment Guide
 
-Everything in this folder (`dhanu-17-git/`) is pre-configured for **`dhanu-17-git`** (**DHANUSH M**, **STUDENT @ NIE**). Follow the steps below to publish it as your special GitHub Profile README and activate the automated contribution graphs.
+Everything in this folder (`dhanu-17-git/`) is pre-configured for **`dhanu-17-git`** (**DHANUSH M**, **STUDENT @ NIE**). Follow the steps below to publish it as your special GitHub Profile README and customize your contact links.
 
 ---
 
@@ -21,28 +21,19 @@ git commit -m "feat: launch The Will of D. Grand Line GitHub profile"
 git push -u origin main
 ```
 
-> **Note:** Make sure `.github/workflows/profile-3d.yml`, `.github/workflows/github-snake.yml`, all 5 `.svg` banners (`hero.svg`, `pirate-code.svg`, `haki-arsenal.svg`, `bounty-id.svg`, `grand-line-connect.svg`), and `README.md` are included in the commit. (You can keep or ignore `8k-masters/` depending on whether you want the 8K PNG wall art archived in the repo.)
+> **Note:** Make sure `README.md` and all SVG assets (`hero.svg`, `divider-slash.svg`, `grand-line-reel.svg`, `haki-arsenal.svg`, `bounty-id.svg`, `mission-agrimart.svg`, `mission-ksp.svg`, `mission-agentic.svg`, `mission-academic.svg`, `grand-line-connect.svg`) are included in the commit. (You can keep or `.gitignore` `8k-masters/` depending on whether you want the 8K PNG wall art archived in the repo.)
 
 ---
 
-## 2. Enable GitHub Actions for the 3D Log Pose & Contribution Snake
+## 2. Optional: Re-enabling 3D Contribution & Snake Actions (SHA-1 Repos Only)
 
-Two workflows live inside `.github/workflows/`:
+Automated `.github/workflows/*.yml` files (`profile-3d.yml` and `github-snake.yml`) are **intentionally omitted** here because third-party actions such as `yoshi389111/github-profile-3d-contrib` and `Platane/snk` can fail on repositories created with **SHA-256** object format, producing red failed Action runs on every push.
 
-| Workflow | Output | Schedule |
-| :--- | :--- | :--- |
-| `.github/workflows/profile-3d.yml` | `./profile-3d-contrib/profile-night-view.svg` on `main` | Daily `18:00 UTC` + push to `main` + manual |
-| `.github/workflows/github-snake.yml` | `github-contribution-grid-snake-dark.svg` & `github-contribution-grid-snake-crimson.svg` on `output` branch | Daily `00:00 UTC` + push to `main` + manual |
+If your `dhanu-17-git/dhanu-17-git` repository uses standard **SHA-1** and you want automated graphs:
 
-### One-time GitHub Permissions Setup
-1. Open `https://github.com/dhanu-17-git/dhanu-17-git/settings/actions`.
-2. Under **Workflow permissions**, select **Read and write permissions** and click **Save**.
-3. Go to the **Actions** tab:
-   - Click **3D Grand Line Log Pose ⚓** → **Run workflow** (`main`) to generate `./profile-3d-contrib/profile-night-view.svg` immediately.
-   - Click **Generate Grand Line Snake 🐍** → **Run workflow** (`main`) to create the `output` branch and render `github-contribution-grid-snake-dark.svg`.
-4. Pull locally (`git pull origin main`) once the 3D action commits `./profile-3d-contrib/`.
-
-> **Tip:** Both workflows are already pinned to `dhanu-17-git`. If you ever want the crimson/gold Grand Line snake (`github-contribution-grid-snake-crimson.svg`) instead of the dark palette, swap `github-contribution-grid-snake-dark.svg` in `README.md` for `github-contribution-grid-snake-crimson.svg`.
+1. Open `https://github.com/dhanu-17-git/dhanu-17-git/settings/actions` and set **Workflow permissions** to **Read and write permissions**.
+2. Add `.github/workflows/profile-3d.yml` (using `yoshi389111/github-profile-3d-contrib@latest` with `USERNAME: dhanu-17-git`) and/or `.github/workflows/github-snake.yml` (using `Platane/snk/svg-only@v3` with `github_user_name: dhanu-17-git` pushing to an `output` branch).
+3. Run the workflows once from the **Actions** tab, then embed `./profile-3d-contrib/profile-night-view.svg` or `https://raw.githubusercontent.com/dhanu-17-git/dhanu-17-git/output/github-contribution-grid-snake-dark.svg` in `README.md`.
 
 ---
 
