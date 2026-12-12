@@ -1,21 +1,21 @@
 <div align="center">
 
 <!-- 🏴‍☠️ HERO BANNER — THE WILL OF D. · GRAND LINE EDITION -->
-<img src="./hero.svg?v=1" alt="DHANUSH M — STUDENT @ NIE | The Will of D. · Grand Line Edition" width="100%"/>
+<img src="./hero.svg?v=2" alt="DHANUSH M — STUDENT @ NIE | The Will of D. · Grand Line Edition" width="100%"/>
 
 <br/>
 <img src="./divider-slash.svg?v=1" alt="" width="100%"/>
 <br/>
 
-<!-- ⚔️ THE WILL OF D. — BORDERLESS MANGA REEL -->
-<img src="./grand-line-reel.svg?v=1" alt="The Will of D. — Inherited Across Eras" width="100%"/>
+<!-- ⛵ GRAND LINE VOYAGE — THOUSAND SUNNY CONTRIBUTION OCEAN -->
+<img src="./grand-line-contrib.svg?v=1" alt="Thousand Sunny Sailing dhanu-17-git Grand Line Contributions" width="100%"/>
 
 <br/>
 <img src="./divider-slash.svg?v=1" alt="" width="100%"/>
 <br/>
 
 <!-- 🔥 HAKI ARSENAL — MONSTER TRIO DEVIL FRUIT STACK -->
-<img src="./haki-arsenal.svg?v=1" alt="Haki Arsenal — Monster Trio Tech Stack" width="100%"/>
+<img src="./haki-arsenal.svg?v=2" alt="Haki Arsenal — Monster Trio Tech Stack" width="100%"/>
 
 <br/>
 <img src="./divider-slash.svg?v=1" alt="" width="100%"/>
@@ -24,8 +24,11 @@
 <!-- 📜 MARINE BOUNTY ID & LIVE LOG DASHBOARD -->
 <img src="./bounty-id.svg?v=1" alt="Grand Line Bounty ID Card & Repository Telemetry" width="100%"/>
 
-<br/>
-<img src="./divider-slash.svg?v=1" alt="" width="100%"/>
+<br/><br/>
+
+<!-- ⚔️ THE WILL OF D. — FOUR HAKI ENGINEERING PILLARS -->
+<img src="./grand-line-reel.svg?v=2" alt="The Will of D. — Four Haki Engineering Pillars" width="100%"/>
+
 <br/>
 
 ## 🏴‍☠️ GRAND LINE MISSIONS · FEATURED FLEET
